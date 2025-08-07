@@ -32,6 +32,10 @@
   background-color: #1c2433;
 }
 
+.error {
+  border: 1px solid crimson
+}
+
 /* :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
